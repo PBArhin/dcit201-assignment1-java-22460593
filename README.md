@@ -2,7 +2,7 @@
 
 Name: PAOLO BUABENG ARHIN  
 Student ID: 22460593  
-Repository: https://github.com/YOUR_GITHUB_USERNAME/dcit201-assignment1-java-YOUR_STUDENT_ID
+Repository: https://github.com/PBArhin/dcit201-assignment1-java-22460593
 
 Java 16 or newer is needed (the code uses pattern matching with `instanceof`).
 
